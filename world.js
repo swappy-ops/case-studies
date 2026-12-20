@@ -582,9 +582,9 @@ function tick(t) {
 
 /* ---------- route & lifecycle ---------- */
 function checkRoute() {
-  /* the living world belongs to Swappypedia's reading room only; the Library
-     and the other rooms are solid interiors and must not show the sky behind them */
-  const on = location.hash.startsWith("#/wiki");
+  /* the living world shows in Swappypedia's reading room and during the opening
+     sequence (html.intro-world); the Library and other rooms are solid interiors */
+  const on = location.hash.startsWith("#/wiki") || document.documentElement.classList.contains("intro-world");
   W.visible = on;
   if (!W.built) { if (on) build(); else return; }
   [W.rootEl, W.frontEl].forEach(x => x.classList.toggle("w-hidden", !on));
