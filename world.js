@@ -582,7 +582,9 @@ function tick(t) {
 
 /* ---------- route & lifecycle ---------- */
 function checkRoute() {
-  const on = location.hash.startsWith("#/wiki") || location.hash === "" || location.hash === "#/";
+  /* the living world belongs to Swappypedia's reading room only; the Library
+     and the other rooms are solid interiors and must not show the sky behind them */
+  const on = location.hash.startsWith("#/wiki");
   W.visible = on;
   if (!W.built) { if (on) build(); else return; }
   [W.rootEl, W.frontEl].forEach(x => x.classList.toggle("w-hidden", !on));
