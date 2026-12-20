@@ -1,0 +1,126 @@
+/* THE POST ROOM — correspondence from the archive desks. */
+.postroom{background:#f6f8fc;min-height:100vh;color:#202124;
+  font:14px/1.55 -apple-system,"Segoe UI",system-ui,"Roboto",sans-serif}
+.postroom a{color:#1a73e8;text-decoration:none}
+.postroom a:hover{text-decoration:underline}
+
+/* top chrome */
+.posthead{display:flex;align-items:center;gap:18px;padding:10px 22px;background:#fff;
+  border-bottom:1px solid #e0e3e8;position:sticky;top:46px;z-index:10}
+.postlogo{font:700 22px/1 ui-serif,Georgia,serif;color:#ea4335;letter-spacing:-.01em;white-space:nowrap}
+.postsearch{flex:1;display:flex;align-items:center;gap:10px;background:#eef1f6;border-radius:8px;
+  padding:9px 16px;max-width:640px}
+.postsearch input{flex:1;background:none;border:none;outline:none;font:14.5px/1 inherit;color:#202124}
+.postava{width:32px;height:32px;border-radius:50%;background:#a04e24;color:#f3eee4;
+  display:grid;place-items:center;font:700 12px/1 inherit;flex:0 0 auto}
+
+/* layout */
+.postgrid{display:grid;grid-template-columns:240px 1fr;min-height:calc(100vh - 108px)}
+.postgrid.reading{grid-template-columns:240px 400px 1fr}
+
+/* rail */
+.postrail{padding:16px 12px;border-right:1px solid #e0e3e8}
+.composebtn{display:flex;align-items:center;gap:10px;background:#fff;color:#3c4043;border:none;
+  border-radius:16px 4px 4px 16px;padding:14px 22px 14px 18px;font:600 14px/1 inherit;cursor:pointer;
+  box-shadow:0 1px 3px rgba(60,64,67,.3);margin:0 4px 18px;transition:.15s}
+.composebtn:hover{background:#f3f6fc;box-shadow:0 2px 6px rgba(60,64,67,.28)}
+.railitem{display:flex;align-items:center;gap:12px;width:100%;background:none;border:none;cursor:pointer;
+  padding:5px 16px 5px 22px;font:500 14px/1.9 inherit;color:#3c4043;border-radius:0 16px 16px 0;text-align:left}
+.railitem:hover{background:#eaeefb}
+.railitem.on{background:#d3e3fd;color:#1a5dab;font-weight:600}
+.railitem b{margin-left:auto;font-weight:600;font-size:12.5px;color:#5f6368}
+.railitem .pill{background:#a04e24;color:#fff;border-radius:10px;padding:1px 8px;font-size:11px}
+.railitem .dot{width:10px;height:10px;border-radius:50%;flex:0 0 auto}
+.raillabel{font:600 12.5px/1 inherit;color:#5f6368;padding:14px 22px 6px;margin:0}
+.clearfilter{color:#1a73e8}
+.clearfilter.hide{display:none}
+
+/* list */
+.maillist{border-right:1px solid #e0e3e8;background:#fff;min-width:0;display:flex;flex-direction:column}
+.maillist.narrow{border-right:1px solid #e0e3e8}
+.mailhead{display:flex;align-items:baseline;gap:12px;padding:14px 18px 10px;justify-content:space-between;flex-wrap:wrap}
+.mailhead h2{font-size:16px;font-weight:600;margin:0}
+.mailhead span{font-size:12px;color:#5f6368}
+.linkback{background:none;border:none;cursor:pointer;color:#1a73e8;font:600 12.5px/1 inherit;padding:4px 0}
+.mailrow{display:flex;align-items:center;gap:12px;padding:8px 18px 8px 10px;cursor:pointer;
+  border-bottom:1px solid #f1f3f4;font-size:13.5px;min-width:0}
+.mailrow:hover{box-shadow:inset 1px 0 0 #dadce0,inset -1px 0 0 #dadce0,0 1px 2px rgba(60,64,67,.15);z-index:1;position:relative}
+.mailrow.unread{background:#f6fbff}
+.mstar{background:none;border:none;cursor:pointer;padding:4px;border-radius:50%;flex:0 0 auto;display:grid;place-items:center}
+.mstar:hover{background:#eef1f6}
+.mfrom{width:120px;flex:0 0 auto;font-weight:400;color:#5f6368;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mailrow.unread .mfrom{font-weight:700;color:#202124}
+.msubj{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#5f6368}
+.msubj b{font-weight:400;color:#5f6368}
+.mailrow.unread .msubj b{font-weight:700;color:#202124}
+.msnip{color:#80868b}
+.mtags{flex:0 0 auto;display:grid;place-items:center}
+.mtags .dot{width:9px;height:9px;border-radius:50%}
+.mreplied{color:#1a73e8;font-size:11px;font-weight:600;flex:0 0 auto}
+.mtime{font-size:11.5px;color:#5f6368;flex:0 0 auto}
+.mailempty{padding:40px 24px;color:#5f6368;font-style:italic}
+
+/* reading pane */
+.mailpane{min-width:0;padding:20px 24px 90px;background:#f6f8fc}
+.mailhint{background:#fff;border:1px solid #e0e3e8;border-radius:10px;padding:26px 28px;max-width:640px}
+.mailhint h3{margin:0 0 8px;font-size:17px}
+.mailhint p{color:#5f6368;margin:0}
+.msgcard{background:#fff;border:1px solid #e0e3e8;border-radius:10px 10px 0 0;padding:24px 28px 18px;max-width:640px}
+.msghead{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid #f1f3f4;padding-bottom:14px}
+.msgfrom{margin:0;font-size:13.5px;color:#202124}
+.msgto{margin:2px 0 0;font-size:12px;color:#5f6368}
+.msgtime{font-size:11.5px;color:#5f6368;white-space:nowrap}
+.msgsubj{font-size:19px;font-weight:600;margin:16px 0 4px;letter-spacing:-.01em}
+.msgbody p{margin:12px 0;font-size:14px;color:#3c4043}
+.msgbody p:first-child{margin-top:14px}
+.msgev{margin:10px 0;padding-left:22px;color:#3c4043}
+.msgev li{margin-bottom:7px;font-size:13.5px}
+.msglinks{display:flex;flex-wrap:wrap;gap:16px;border-top:1px solid #f1f3f4;padding-top:14px}
+.msglinks a{font-size:13px}
+
+/* reply UI */
+.replybox{background:#fff;border:1px solid #e0e3e8;border-top:none;border-radius:0 0 10px 10px;
+  padding:18px 28px 22px;max-width:640px;margin-bottom:16px}
+.replylabel{font:600 11.5px/1 inherit;letter-spacing:.08em;text-transform:uppercase;color:#5f6368;margin:0 0 12px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{background:#fff;border:1px solid #dadce0;border-radius:16px;padding:8px 14px;cursor:pointer;
+  font:500 13px/1 inherit;color:#3c4043;transition:.15s}
+.chip:hover{background:#e8f0fe;border-color:#1a73e8;color:#1a5dab}
+.customrow{display:flex;gap:8px;margin-top:14px}
+.customrow input{flex:1;border:1px solid #dadce0;border-radius:6px;padding:9px 12px;font:13.5px/1 inherit;outline:none}
+.customrow input:focus{border-color:#1a73e8}
+.send{background:#1a73e8;color:#fff;border:none;border-radius:6px;padding:9px 18px;cursor:pointer;
+  font:600 13px/1 inherit}
+.send:hover{background:#1765cc}
+.sentcard{background:#fff;border:1px solid #e0e3e8;border-radius:10px;padding:16px 28px;max-width:640px}
+.sentcard .msgfrom{display:flex;gap:6px;align-items:baseline}
+.sentline{font-size:14px;color:#3c4043;margin:8px 0 0;font-style:italic}
+
+/* compose modal */
+.composeov{position:fixed;inset:0;background:rgba(32,33,36,.45);z-index:60;display:flex;
+  align-items:center;justify-content:center;padding:20px}
+.composecard{background:#fff;border-radius:12px;width:min(480px,94vw);display:flex;flex-direction:column;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);overflow:hidden}
+.composecard header{display:flex;justify-content:space-between;align-items:center;background:#f1f3f4;
+  padding:12px 16px;font-size:14px}
+.composecard .cx{background:none;border:none;cursor:pointer;font-size:15px;color:#5f6368;padding:4px 8px}
+.composecard input,.composecard textarea{border:none;border-bottom:1px solid #f1f3f4;padding:14px 16px;
+  font:14px/1.5 inherit;outline:none;resize:vertical}
+.composecard textarea{min-height:140px}
+.composecard input:focus,.composecard textarea:focus{border-bottom-color:#1a73e8}
+.composerow{display:flex;justify-content:flex-end;padding:12px 16px}
+
+@media (max-width:980px){
+  .postgrid{grid-template-columns:1fr}
+  .postgrid.reading{grid-template-columns:1fr}
+  .postrail{display:flex;flex-wrap:wrap;gap:6px;border-right:none;border-bottom:1px solid #e0e3e8;padding:12px}
+  .postrail nav{display:flex;flex-wrap:wrap;gap:2px}
+  .composebtn{margin:0;padding:10px 16px;border-radius:8px}
+  .raillabel{display:none}
+  .railitem{width:auto;border-radius:8px;padding:6px 12px}
+  .railitem b{margin-left:4px}
+  .maillist{border-right:none}
+  .maillist.narrow{display:none}
+  .mailfrom,.mailrow .mfrom{width:84px}
+  .posthead{top:46px}
+}
