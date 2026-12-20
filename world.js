@@ -133,7 +133,6 @@ function build() {
   awayReport();
 
   addEventListener("resize", () => { W.vw = innerWidth; W.vh = innerHeight; });
-  addEventListener("hashchange", checkRoute);
   document.addEventListener("visibilitychange", () => {
     if (document.hidden) { cancelAnimationFrame(W.raf); W.raf = null; }
     else if (W.visible && !REDUCED) { W.lastT = performance.now(); W.raf = requestAnimationFrame(tick); }
@@ -582,9 +581,14 @@ function tick(t) {
 
 /* ---------- route & lifecycle ---------- */
 function checkRoute() {
-  /* the living world shows in Swappypedia's reading room and during the opening
-     sequence (html.intro-world); the Library and other rooms are solid interiors */
-  const on = location.hash.startsWith("#/wiki") || document.documentElement.classList.contains("intro-world");
+  /* the living world shows in Swappypedia's reading room, behind The Far Room's
+     prism, and during the opening sequence (html.intro-world); the Library and
+     the other rooms are solid interiors */
+  const h = location.hash;
+  const isWiki = h.startsWith("#/wiki");
+  const isFar = h.startsWith("#/far");
+  const on = isWiki || isFar || document.documentElement.classList.contains("intro-world");
+  document.documentElement.classList.toggle("far-world", isFar);
   W.visible = on;
   if (!W.built) { if (on) build(); else return; }
   [W.rootEl, W.frontEl].forEach(x => x.classList.toggle("w-hidden", !on));
@@ -658,6 +662,7 @@ W.openChronicle = openChronicle;
 W.population = () => Object.keys(W.active).length + 22;
 W.d = {};
 
+addEventListener("hashchange", checkRoute);
 if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", () => { checkRoute(); gustLoop(); slowLoop(); });
 else { checkRoute(); gustLoop(); slowLoop(); }
 
