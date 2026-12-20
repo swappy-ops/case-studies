@@ -1,13 +1,13 @@
 /* THE POST ROOM — correspondence from the archive desks. */
 .postroom{background:#f6f8fc;min-height:100vh;color:#202124;
-  font:14px/1.55 -apple-system,"Segoe UI",system-ui,"Roboto",sans-serif}
+  font:14px/1.55 "Switzer","Helvetica Neue",Helvetica,Arial,sans-serif}
 .postroom a{color:#1a73e8;text-decoration:none}
 .postroom a:hover{text-decoration:underline}
 
 /* top chrome */
 .posthead{display:flex;align-items:center;gap:18px;padding:10px 22px;background:#fff;
   border-bottom:1px solid #e0e3e8;position:sticky;top:46px;z-index:10}
-.postlogo{font:700 22px/1 ui-serif,Georgia,serif;color:#ea4335;letter-spacing:-.01em;white-space:nowrap}
+.postlogo{font:700 22px/1 "Switzer","Helvetica Neue",Helvetica,Arial,sans-serif;color:#ea4335;letter-spacing:-.01em;white-space:nowrap}
 .postsearch{flex:1;display:flex;align-items:center;gap:10px;background:#eef1f6;border-radius:8px;
   padding:9px 16px;max-width:640px}
 .postsearch input{flex:1;background:none;border:none;outline:none;font:14.5px/1 inherit;color:#202124}

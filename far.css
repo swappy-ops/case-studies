@@ -10,13 +10,13 @@
 .far-kicker{font:700 10.5px/1 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.3em;
   color:hsl(305 90% 72%);text-shadow:0 0 12px hsl(305 90% 60% / .8)}
 .farhead{max-width:820px;margin:0 auto;padding:90px 28px 46px;text-align:center;position:relative}
-.farhead .warp{font:700 clamp(34px,5.4vw,60px)/1.05 ui-sans-serif,system-ui,sans-serif;margin:16px 0 18px;
+.farhead .warp{font:700 clamp(34px,5.4vw,60px)/1.05 "Switzer","Helvetica Neue",Helvetica,Arial,sans-serif;margin:16px 0 18px;
   letter-spacing:-.02em;color:hsl(0 0% 98%);
   text-shadow:3px 0 0 hsl(305 95% 60% / .55),-3px 0 0 hsl(168 95% 55% / .55);
   animation:swim 7s ease-in-out infinite}
 @keyframes swim{0%,100%{text-shadow:3px 0 0 hsl(305 95% 60% / .55),-3px 0 0 hsl(168 95% 55% / .55)}
   50%{text-shadow:-4px 2px 0 hsl(32 95% 60% / .55),4px -2px 0 hsl(222 95% 60% / .55)}}
-.far-lede{font:17px/1.8 ui-serif,Georgia,serif;color:rgba(239,234,255,.8);max-width:62ch;margin:0 auto}
+.far-lede{font:17px/1.8 "Switzer","Helvetica Neue",Helvetica,Arial,sans-serif;color:rgba(239,234,255,.8);max-width:62ch;margin:0 auto}
 .far-count{font:700 10.5px/1 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.22em;
   color:hsl(168 85% 68%);margin-top:24px}
 
@@ -35,9 +35,9 @@
 @keyframes spin{to{transform:rotate(360deg)}}
 .portal:hover .iris{filter:blur(3px) saturate(2.4) hue-rotate(70deg) contrast(1.4)}
 .portal:hover .iris::after{opacity:1;filter:blur(22px)}
-.portal .pname{font:700 15px/1.3 ui-sans-serif,system-ui,sans-serif;color:#f4efff;
+.portal .pname{font:700 15px/1.3 "Switzer","Helvetica Neue",Helvetica,Arial,sans-serif;color:#f4efff;
   text-shadow:1.5px 0 0 hsl(var(--h1) 95% 60% / .7),-1.5px 0 0 hsl(var(--h2) 95% 60% / .7)}
-.portal .ptag{font:italic 12.5px/1.6 ui-serif,Georgia,serif;color:rgba(239,234,255,.55);max-width:26ch}
+.portal .ptag{font:italic 12.5px/1.6 "Switzer","Helvetica Neue",Helvetica,Arial,sans-serif;color:rgba(239,234,255,.55);max-width:26ch}
 
 .farfoot{text-align:center;padding:30px 28px 52px;color:rgba(239,234,255,.5);position:relative;
   font:600 10px/1.9 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.16em}
@@ -58,13 +58,13 @@
 .trip .talebar{padding-top:44px}
 .beat{margin:58px 0}
 .beat.hero{margin-top:40px;text-align:center}
-.gradient-word{font:800 clamp(40px,7vw,76px)/1.02 ui-sans-serif,system-ui,sans-serif;letter-spacing:-.03em;
+.gradient-word{font:800 clamp(40px,7vw,76px)/1.02 "Switzer","Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:-.03em;
   margin:18px 0 10px;background:linear-gradient(92deg,hsl(var(--h1) 95% 72%),hsl(var(--h2) 95% 70%),hsl(var(--h3) 95% 74%),hsl(var(--h1) 95% 72%));
   background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;
   animation:slide 6s linear infinite}
 @keyframes slide{to{background-position:220% 0}}
-.vision-line{font:italic 19px/1.7 ui-serif,Georgia,serif;color:rgba(255,255,255,.85);max-width:46ch;margin:0 auto}
-.beat-body{font:17.5px/1.9 ui-serif,Georgia,serif;color:#f2ecff;margin:14px 0 0}
+.vision-line{font:italic 19px/1.7 "Switzer","Helvetica Neue",Helvetica,Arial,sans-serif;color:rgba(255,255,255,.85);max-width:46ch;margin:0 auto}
+.beat-body{font:17.5px/1.9 "Switzer","Helvetica Neue",Helvetica,Arial,sans-serif;color:#f2ecff;margin:14px 0 0}
 .beat-body.final{font-weight:600;color:#fff;text-shadow:0 0 18px hsl(var(--h1) 95% 60% / .6)}
 
 .blog{list-style:none;margin:16px 0 0;padding:0}

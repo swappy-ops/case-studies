@@ -169,13 +169,13 @@
 .w-status:hover { background: #fffdf6; }
 .w-status-glyph { color: #a04e24; display: grid; place-items: center; }
 .w-status-weather { color: #71685a; letter-spacing: .06em; text-transform: none;
-  font-style: italic; font-family: ui-serif,Georgia,serif; font-size: 12px; }
+  font-style: italic; font-family: "Switzer","Helvetica Neue",Helvetica,Arial,sans-serif; font-size: 12px; }
 
 .w-chronicle { position: fixed; left: 18px; bottom: 64px; z-index: 85; pointer-events: auto;
   width: min(380px, calc(100vw - 36px)); max-height: min(60vh, 480px); overflow: auto;
   background: #fbf7ec; color: #1c1710; border: 1px solid rgba(70,60,40,.4); border-radius: 2px;
   box-shadow: 0 14px 44px rgba(20,16,8,.3); padding: 16px 18px 14px;
-  font: 14px/1.55 ui-serif,Georgia,serif; }
+  font: 14px/1.55 "Switzer","Helvetica Neue",Helvetica,Arial,sans-serif; }
 .w-chronicle header { display: flex; justify-content: space-between; align-items: center;
   border-bottom: 1px solid rgba(70,60,40,.25); padding-bottom: 9px; margin-bottom: 9px; }
 .w-ch-title { font: 600 11px/1 ui-monospace,SFMono-Regular,Menlo,monospace;

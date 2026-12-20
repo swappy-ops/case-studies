@@ -4,13 +4,13 @@
   --ink:#141210; --paper:#f3eee4; --paper-2:#ebe4d7; --muted:#716858;
   --line:#d5cbb9; --accent:#a04e24; --accent-soft:#f0dfd1; --dark:#1b1815;
   --page:#fbf7ec; --wood-1:#9c7d5f; --wood-2:#6e523a;
-  --serif:ui-serif,Georgia,"Times New Roman",serif;
+  --serif:"Switzer","Helvetica Neue",Helvetica,Arial,sans-serif;
   --mono:ui-monospace,SFMono-Regular,Menlo,"Cascadia Mono",monospace;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--paper);color:var(--ink);
-  font:16px/1.65 -apple-system,"Segoe UI",system-ui,sans-serif}
+  font:16px/1.65 "Switzer","Helvetica Neue",Helvetica,Arial,sans-serif}
 button{font:inherit;color:inherit}
 a{color:inherit}
 
@@ -31,16 +31,16 @@ a{color:inherit}
 /* toast */
 .archtoast{position:fixed;left:50%;bottom:34px;transform:translateX(-50%);z-index:100;
   background:#141210;color:#f3eee4;border:1px solid rgba(216,178,106,.5);border-radius:999px;
-  padding:12px 22px;font:500 13px/1.5 ui-serif,Georgia,serif;box-shadow:0 10px 30px rgba(0,0,0,.35);
+  padding:12px 22px;font:500 13px/1.5 "Switzer","Helvetica Neue",Helvetica,Arial,sans-serif;box-shadow:0 10px 30px rgba(0,0,0,.35);
   max-width:min(90vw,560px);animation:toastin .25s ease}
 @keyframes toastin{from{opacity:0;transform:translateX(-50%) translateY(10px)}to{opacity:1;transform:translateX(-50%)}}
 
 /* ---------- library head ---------- */
 .libhead{max-width:900px;margin:0 auto;padding:72px 28px 46px;text-align:center}
 .kicker{font:600 11px/1 ui-monospace,SFMono-Regular,Menlo,"Cascadia Mono",monospace;letter-spacing:.22em;text-transform:uppercase;color:var(--accent)}
-.libhead h1{font:600 clamp(32px,4.6vw,54px)/1.08 ui-serif,Georgia,serif;letter-spacing:-.02em;margin:18px auto 16px;max-width:22ch}
+.libhead h1{font:600 clamp(32px,4.6vw,54px)/1.08 "Switzer","Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:-.02em;margin:18px auto 16px;max-width:22ch}
 .libhead .lede{font-size:17.5px;color:var(--muted);max-width:62ch;margin:0 auto}
-.libhead .lede em{font-family:ui-serif,Georgia,serif;color:var(--ink)}
+.libhead .lede em{font-family:"Switzer","Helvetica Neue",Helvetica,Arial,sans-serif;color:var(--ink)}
 .lib-meta{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 34px;margin-top:30px;
   font:500 11px/1 ui-monospace,SFMono-Regular,Menlo,"Cascadia Mono",monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
 .lib-meta b{color:var(--ink);font-weight:600}
@@ -75,7 +75,7 @@ a{color:inherit}
   box-shadow:inset 2px 0 0 rgba(255,255,255,.09),inset -4px 0 0 rgba(0,0,0,.22),
     6px 14px 18px rgba(20,18,16,.35)}
 .book .no{font:600 9px/1 ui-monospace,SFMono-Regular,Menlo,"Cascadia Mono",monospace;letter-spacing:.1em;color:#d8b26a}
-.book .bt{writing-mode:vertical-rl;font:600 13.5px/1.1 ui-serif,Georgia,serif;letter-spacing:.03em;
+.book .bt{writing-mode:vertical-rl;font:600 13.5px/1.1 "Switzer","Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:.03em;
   color:#f3eee4;max-height:78%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .book .sk{font:600 7.5px/1 ui-monospace,SFMono-Regular,Menlo,"Cascadia Mono",monospace;letter-spacing:.08em;color:rgba(243,238,228,.65);white-space:nowrap}
 .book::after{content:"";position:absolute;left:4px;right:4px;top:14%;height:1px;
@@ -91,7 +91,7 @@ a{color:inherit}
   box-shadow:0 -6px 18px rgba(20,18,16,.25)}
 .catalog .tag{font:600 10px/1 ui-monospace,SFMono-Regular,Menlo,"Cascadia Mono",monospace;letter-spacing:.16em;text-transform:uppercase;
   color:#d8b26a;white-space:nowrap}
-.catalog .txt{font:500 13px/1.5 ui-serif,Georgia,serif;color:rgba(243,238,228,.85);font-style:italic;
+.catalog .txt{font:500 13px/1.5 "Switzer","Helvetica Neue",Helvetica,Arial,sans-serif;color:rgba(243,238,228,.85);font-style:italic;
   overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 
 /* ---------- reader ---------- */
@@ -101,7 +101,7 @@ a{color:inherit}
 .rbar .back{background:none;border:none;cursor:pointer;color:var(--muted);
   font:600 11px/1 ui-monospace,SFMono-Regular,Menlo,"Cascadia Mono",monospace;letter-spacing:.14em;text-transform:uppercase;padding:6px 2px}
 .rbar .back:hover{color:var(--accent)}
-.rbar .rtitle{font:600 15px/1.2 ui-serif,Georgia,serif;flex:1;min-width:160px;white-space:nowrap;
+.rbar .rtitle{font:600 15px/1.2 "Switzer","Helvetica Neue",Helvetica,Arial,sans-serif;flex:1;min-width:160px;white-space:nowrap;
   overflow:hidden;text-overflow:ellipsis}
 .modeseg{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden}
 .modeseg button{background:transparent;border:none;cursor:pointer;padding:8px 14px;
@@ -127,14 +127,14 @@ a{color:inherit}
   font:600 10px/1 ui-monospace,SFMono-Regular,Menlo,"Cascadia Mono",monospace;letter-spacing:.14em;color:var(--muted)}
 .pg-kicker{font:600 10px/1 ui-monospace,SFMono-Regular,Menlo,"Cascadia Mono",monospace;letter-spacing:.2em;text-transform:uppercase;
   color:var(--accent);margin:0 0 20px}
-.page p{font:15.5px/1.75 ui-serif,Georgia,serif;margin:0 0 16px}
+.page p{font:15.5px/1.75 "Switzer","Helvetica Neue",Helvetica,Arial,sans-serif;margin:0 0 16px}
 .page p.lead::first-letter{font-size:44px;line-height:.85;font-weight:600;float:left;
-  padding:6px 10px 0 0;color:var(--accent);font-family:ui-serif,Georgia,serif}
-.page .rune{font:600 22px/1 ui-serif,Georgia,serif;color:var(--accent);margin:6px 0 22px}
+  padding:6px 10px 0 0;color:var(--accent);font-family:"Switzer","Helvetica Neue",Helvetica,Arial,sans-serif}
+.page .rune{font:600 22px/1 "Switzer","Helvetica Neue",Helvetica,Arial,sans-serif;color:var(--accent);margin:6px 0 22px}
 /* title page */
 .tp{align-items:center;text-align:center;justify-content:center}
-.tp h1{font:600 clamp(26px,3vw,36px)/1.15 ui-serif,Georgia,serif;letter-spacing:-.01em;margin:14px 0 14px}
-.tp .tg{font:italic 16.5px/1.55 ui-serif,Georgia,serif;color:var(--muted);max-width:30ch;margin:0 auto 26px}
+.tp h1{font:600 clamp(26px,3vw,36px)/1.15 "Switzer","Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:-.01em;margin:14px 0 14px}
+.tp .tg{font:italic 16.5px/1.55 "Switzer","Helvetica Neue",Helvetica,Arial,sans-serif;color:var(--muted);max-width:30ch;margin:0 auto 26px}
 .tp .meta{font:600 10px/2 ui-monospace,SFMono-Regular,Menlo,"Cascadia Mono",monospace;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
 .tp .meta b{color:var(--ink)}
 .orn{display:flex;align-items:center;gap:10px;color:var(--accent);margin:10px 0}
@@ -144,7 +144,7 @@ a{color:inherit}
 .front .fl b{display:block;color:var(--ink);font-weight:600}
 /* evidence page */
 .page ul.ev{list-style:none;margin:0;padding:0 0 0 22px;border-left:1px solid var(--line)}
-.page ul.ev li{position:relative;padding:0 0 16px 14px;font:14px/1.6 ui-serif,Georgia,serif;color:#3c3730}
+.page ul.ev li{position:relative;padding:0 0 16px 14px;font:14px/1.6 "Switzer","Helvetica Neue",Helvetica,Arial,sans-serif;color:#3c3730}
 .page ul.ev li::before{content:"";position:absolute;left:-26px;top:8px;width:7px;height:7px;
   border-radius:50%;background:var(--accent)}
 .page ul.ev li .ei{font:600 9px/1 ui-monospace,SFMono-Regular,Menlo,"Cascadia Mono",monospace;letter-spacing:.1em;color:var(--accent);
@@ -174,15 +174,15 @@ a{color:inherit}
 .scrollbook{max-width:730px;margin:0 auto}
 .scrollbook .cvr{text-align:center;border:1px solid var(--line);background:var(--page);
   box-shadow:0 12px 28px rgba(20,18,16,.14);padding:56px 40px;margin-bottom:34px;border-radius:3px}
-.scrollbook .cvr h1{font:600 clamp(28px,3.6vw,40px)/1.14 ui-serif,Georgia,serif;margin:14px 0 12px}
-.scrollbook .cvr .tg{font:italic 17px/1.55 ui-serif,Georgia,serif;color:var(--muted);max-width:52ch;margin:0 auto}
+.scrollbook .cvr h1{font:600 clamp(28px,3.6vw,40px)/1.14 "Switzer","Helvetica Neue",Helvetica,Arial,sans-serif;margin:14px 0 12px}
+.scrollbook .cvr .tg{font:italic 17px/1.55 "Switzer","Helvetica Neue",Helvetica,Arial,sans-serif;color:var(--muted);max-width:52ch;margin:0 auto}
 .chap{border-top:1px solid var(--line);padding:34px 0 10px}
 .chap .pg-kicker{margin-bottom:14px}
-.chap p{font:16.5px/1.78 ui-serif,Georgia,serif;margin:0 0 15px}
+.chap p{font:16.5px/1.78 "Switzer","Helvetica Neue",Helvetica,Arial,sans-serif;margin:0 0 15px}
 .chap p.lead::first-letter{font-size:46px;line-height:.85;font-weight:600;float:left;
   padding:6px 10px 0 0;color:var(--accent)}
 .chap ul.ev{list-style:none;margin:8px 0 14px;padding:0 0 0 24px;border-left:1px solid var(--line)}
-.chap ul.ev li{position:relative;padding:0 0 15px 14px;font:14.5px/1.6 ui-serif,Georgia,serif;color:#3c3730}
+.chap ul.ev li{position:relative;padding:0 0 15px 14px;font:14.5px/1.6 "Switzer","Helvetica Neue",Helvetica,Arial,sans-serif;color:#3c3730}
 .chap ul.ev li::before{content:"";position:absolute;left:-28px;top:9px;width:7px;height:7px;
   border-radius:50%;background:var(--accent)}
 .chap ul.ev li .ei{font:600 9px/1 ui-monospace,SFMono-Regular,Menlo,"Cascadia Mono",monospace;letter-spacing:.1em;color:var(--accent);display:block;margin-bottom:3px}
@@ -195,12 +195,12 @@ a{color:inherit}
 .brief{max-width:640px;margin:0 auto;background:var(--page);border:1px solid var(--line);
   box-shadow:0 12px 28px rgba(20,18,16,.14);border-radius:3px;padding:48px 46px}
 .brief .pg-kicker{margin-bottom:14px}
-.brief h1{font:600 32px/1.14 ui-serif,Georgia,serif;margin:0 0 10px}
-.brief .tg{font:italic 16px/1.55 ui-serif,Georgia,serif;color:var(--muted);margin:0 0 26px}
+.brief h1{font:600 32px/1.14 "Switzer","Helvetica Neue",Helvetica,Arial,sans-serif;margin:0 0 10px}
+.brief .tg{font:italic 16px/1.55 "Switzer","Helvetica Neue",Helvetica,Arial,sans-serif;color:var(--muted);margin:0 0 26px}
 .brief dl{margin:0}
 .brief dt{font:600 10px/1 ui-monospace,SFMono-Regular,Menlo,"Cascadia Mono",monospace;letter-spacing:.18em;text-transform:uppercase;
   color:var(--accent);margin:20px 0 8px}
-.brief dd{margin:0;font:15.5px/1.7 ui-serif,Georgia,serif}
+.brief dd{margin:0;font:15.5px/1.7 "Switzer","Helvetica Neue",Helvetica,Arial,sans-serif}
 .brief .verdict{background:linear-gradient(transparent 62%,var(--accent-soft) 62%)}
 .brief .links{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
 .brief .links a{border:1px solid var(--ink);border-radius:999px;padding:10px 18px;text-decoration:none;
@@ -210,15 +210,15 @@ a{color:inherit}
 /* evidence mode */
 .evtrail{max-width:680px;margin:0 auto}
 .evtrail .head{border-bottom:1px solid var(--line);padding-bottom:26px;margin-bottom:10px}
-.evtrail .head h1{font:600 30px/1.15 ui-serif,Georgia,serif;margin:12px 0 8px}
-.evtrail .head .tg{font:italic 16px/1.5 ui-serif,Georgia,serif;color:var(--muted)}
+.evtrail .head h1{font:600 30px/1.15 "Switzer","Helvetica Neue",Helvetica,Arial,sans-serif;margin:12px 0 8px}
+.evtrail .head .tg{font:italic 16px/1.5 "Switzer","Helvetica Neue",Helvetica,Arial,sans-serif;color:var(--muted)}
 .evtrail ol{list-style:none;margin:0;padding:0;border-left:1px solid var(--line);counter-reset:ev}
 .evtrail ol li{position:relative;padding:0 0 26px 26px;counter-increment:ev}
 .evtrail ol li::before{content:"";position:absolute;left:-4px;top:9px;width:7px;height:7px;
   border-radius:50%;background:var(--accent)}
 .evtrail ol li::after{content:counter(ev,decimal-leading-zero);position:absolute;left:0;top:-6px;
   transform:translateX(-115%);font:600 10px/1 ui-monospace,SFMono-Regular,Menlo,"Cascadia Mono",monospace;color:var(--accent);letter-spacing:.1em}
-.evtrail ol li p{font:15.5px/1.6 ui-serif,Georgia,serif;margin:0 0 4px}
+.evtrail ol li p{font:15.5px/1.6 "Switzer","Helvetica Neue",Helvetica,Arial,sans-serif;margin:0 0 4px}
 .evtrail ol li .when{font:600 9px/1 ui-monospace,SFMono-Regular,Menlo,"Cascadia Mono",monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
 .evtrail .links{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
 .evtrail .links a{border:1px solid var(--ink);border-radius:999px;padding:10px 18px;text-decoration:none;

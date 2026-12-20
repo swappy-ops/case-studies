@@ -1,6 +1,6 @@
 /* THE DATA DESK — a clean, Kaggle-style dataset viewer. */
 .deskroom{background:#fff;min-height:100vh;color:#202124;
-  font:14px/1.6 -apple-system,"Segoe UI",system-ui,"Roboto",sans-serif}
+  font:14px/1.6 "Switzer","Helvetica Neue",Helvetica,Arial,sans-serif}
 .deskroom a{color:#1a73e8;text-decoration:none}
 .deskroom a:hover{text-decoration:underline}
 .deskroom h1{margin:0}
